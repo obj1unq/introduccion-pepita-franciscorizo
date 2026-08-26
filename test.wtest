@@ -1,0 +1,18 @@
+import pepita.*
+describe "Pepita "{
+    test "Ejercicio 1 "{
+        pepita.volar(200)
+        assert.equals(70,pepita.energia())
+        pepita.volar(350)
+        assert.equals(25,pepita.energia())
+        pepita.descansar()
+        assert.equals(35,pepita.energia())
+    }
+    test "Ejercicio 2"{
+        pepita.volar(900)
+        assert.equals(25, pepita.energia()) // esta cansada
+        pepita.comer(alpiste)
+        pepita.comer(alpiste)
+        assert.equals(50, pepita.energia()) // ya no esta cansada
+    }
+}

@@ -1,12 +1,20 @@
 object pepita {
   var energia = 100
-
+  method energia(){
+    return energia
+  }
   method volar(metros) {
-    energia = energia - 10 + (1 * metros) 
+    energia -= (10 + metros / 10) 
   }
 
   method comer(alimento) {
   
+  }
+  method descansar(){
+    energia = energia + 10
+  }
+  method estaCansada(){
+    return energia < 30
   }
 }
 
