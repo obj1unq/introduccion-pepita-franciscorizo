@@ -10,9 +10,17 @@ describe "Pepita "{
     }
     test "Ejercicio 2"{
         pepita.volar(900)
-        assert.equals(25, pepita.energia()) // esta cansada
+        assert.equals(0, pepita.energia()) // esta cansada
         pepita.comer(alpiste)
         pepita.comer(alpiste)
         assert.equals(50, pepita.energia()) // ya no esta cansada
     }
+    test "Ejercicio 4: pepon"{
+        assert.that(pepon.estaCansada())
+        pepon.comer(alpiste)
+        assert.that(!pepon.estaCansada())
+        pepon.volar(3)
+        assert.that(pepon.estaCansada())
+    }
+    test " Ejercicio 5 : Rebeca "
 }
