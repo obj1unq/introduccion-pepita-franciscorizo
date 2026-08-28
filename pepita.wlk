@@ -57,16 +57,29 @@ object pepon {
   method estaCansada(){
     return energia <= 30
   }
+  method energia() {
+    return energia
+  }
 }
 object rebeca{
- var ave = pepon
+ var ave = null
  var cenas = 0
  method alimentar(alimento) {
 
-         ave.alimentar(alimento)
+         ave.comer(alimento)
          cenas += 1
  }
  method cenas() {
-   
+   // devuelve la cantidad de veces que rebeca le dio de alimentar a su ave
+   // desde que la esta entrenando. 
+   return cenas
+ }
+ method ave() {
+   return ave
+ }
+
+ method entrenar(nuevaAve){
+      ave = nuevaAve
+      cenas = 0
  }
 }

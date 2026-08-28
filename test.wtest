@@ -22,5 +22,16 @@ describe "Pepita "{
         pepon.volar(3)
         assert.that(pepon.estaCansada())
     }
-    test " Ejercicio 5 : Rebeca "
+    test " Ejercicio 5 : Rebeca "{
+        rebeca.entrenar(pepita)
+        assert.equals(pepita, rebeca.ave())
+        rebeca.alimentar(alpiste)
+        rebeca.alimentar(alpiste)
+        assert.equals(2, rebeca.cenas())
+        rebeca.entrenar(pepon)
+        rebeca.alimentar(alpiste)
+        assert.equals(1, rebeca.cenas())
+        rebeca.entrenar(pepita)
+        assert.equals(0,rebeca.cenas())
+    }
 }
